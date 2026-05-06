@@ -209,3 +209,33 @@ footer {
     height: 500px;
 
 }
+
+.slide {
+    display: none;
+    width: 100px;
+    height: 100px;
+    animation: fade 1s;
+}
+
+.slide.active {
+    display: block;
+}
+
+.slide img,
+.video-container video,
+.video-container iframe {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border: none;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0.4;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
